@@ -7,5 +7,5 @@ https://www.capitalone.com/tech/cloud/what-is-a-cluster/
 https://phoenixnap.com/kb/set-up-cron-job-linux
 
 # Bash
-check env variables "env | grep -i my" 
-change file permissions "chmod +x docker-entrypoint.sh"
+* check env variables "env | grep -i my" 
+* change file permissions "chmod +x docker-entrypoint.sh"
